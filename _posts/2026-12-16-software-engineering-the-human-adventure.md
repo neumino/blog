@@ -2,7 +2,7 @@
 layout: post
 category : Growing-as-an-engineer
 tags : [softwareengineering, career, people, holidays]
-title: "Software engineering: The human adventure"
+title: The human adventure
 ---
 {% include JB/setup %}
 
